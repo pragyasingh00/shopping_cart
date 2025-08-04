@@ -1,6 +1,6 @@
 ---
 
-#  Shopping Cart System (CLI App)
+#  Shopping Cart System 
 
 This is a fully open Shopping Cart CLI application in Python, designed to simulate the way shopping is done in malls — where users manually enter item names, prices, and quantities. It's simple, intuitive, and runs in your terminal or command prompt.
 
